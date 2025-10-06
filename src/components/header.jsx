@@ -5,7 +5,7 @@ function Header() {
 
   return (
     <>
-    <header className='flex items-center justify-center max-w h-[65px] bg-black'>
+    <header className='flex items-center justify-center max-w h-[65px] '>
         <div className='gap-5 flex items-center justify-center w-[506px] h-[65px]'>
             <img src={logo} className='w-[123px] h-[24px]'/>
             <a href="" className='text-sm text-white'>Product</a>
