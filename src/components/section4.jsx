@@ -1,5 +1,7 @@
 import '../App.css'
-import section4img from '../assets/section4.png' 
+import section4img from '../assets/section4.png'
+import krest from '../assets/krest.png'
+import wifi from '../assets/wifi.png'
 
 function Section4() {
     return (
@@ -18,6 +20,7 @@ function Section4() {
 
                 <div className="flex space-x-16">
                     <div>
+                        <img src={wifi} className='pb-2' />
                         <p className=" text-lg mb-3 text-[#FFFFFF]">
                             CDN integration
                         </p>
@@ -30,6 +33,7 @@ function Section4() {
                     </div>
 
                     <div>
+                        <img src={krest} className='pb-2' />
                         <p className=" text-lg mb-3 text-[#FFFFFF]">
                             Auto transformation & optimisation
                         </p>
@@ -65,7 +69,7 @@ function Section4() {
                 </div>
 
                 <div className="bg-[#181818] rounded-b-lg overflow-hidden">
-                    <img src={section4img} className="w-full h-auto object-cover"/>
+                    <img src={section4img} className="w-full h-auto object-cover" />
                 </div>
             </div>
         </section>

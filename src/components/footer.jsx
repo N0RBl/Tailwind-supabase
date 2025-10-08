@@ -1,6 +1,7 @@
 import '../App.css'
 import logo from '../assets/logo.png'
-import git from '../assets/git.png'
+import gitgray from '../assets/git-gray.png'
+import twiter from '../assets/twiter.png'
 
 function Footer() {
 
@@ -11,8 +12,8 @@ function Footer() {
             <div className='w-[352px] h-[208px] '>
                 <img src={logo}/>
                 <div className='flex pt-5 gap-1.5'>
-                    <img src={git} className=''/>
-                    <img src={git} className=''/>
+                    <img src={twiter} className=''/>
+                    <img src={gitgray} className=''/>
                 </div>
             </div>
             <div className='w-[160px] h-[206px]'>
